@@ -1,8 +1,27 @@
 # 机器学习与人工智能算法练习
 
-使用 Python、NumPy、scikit-learn 和 PyTorch 完成的本科算法练习。源码按方向收录在 `undergraduate/`，后续研究生项目会以单独的目录和说明加入索引。
+收录 Python、NumPy、scikit-learn 和 PyTorch 的算法实现与实验。基础部分覆盖分类、聚类、神经网络和搜索；进阶部分加入模型比较、迁移学习与数据质量。
 
-## 本科项目索引
+## 进阶项目索引
+
+| 方向 | 项目 | 实验内容 |
+| --- | --- | --- |
+| 表格分类 | [表格生存预测基线](graduate/tabular-survival-baseline/README.md) | 分层交叉验证比较决策树与随机森林 |
+| 表格分类 | [树模型与集成学习对比](graduate/tree-ensemble-classification/README.md) | 分组中位数填补与重复分层交叉验证 |
+| 视觉与文本 | [图像迁移学习与神经网络基础](graduate/image-transfer-learning/README.md) | VGG16 冻结特征、端到端微调与 NumPy 梯度检查 |
+| 视觉与文本 | [影评情感分类](graduate/movie-review-sentiment/README.md) | TF-IDF、逻辑回归和单例解释 |
+| 强化学习 | [游戏视觉强化学习实现对比](graduate/visual-rl-implementation-review/README.md) | 两套 DDPG 实现的流程比较与数值复核 |
+| 数据质量与选择 | [多标注者标签融合](graduate/multi-annotator-label-curation/README.md) | 折外概率与 CROWDLAB 共识标签 |
+| 数据质量与选择 | [标签错误检测](graduate/label-error-detection/README.md) | XGBoost 折外概率与 confident joint |
+| 数据质量与选择 | [主动学习与熵筛选](graduate/active-learning-and-entropy-selection/README.md) | 主动采样、近邻扩展与微调数据筛选 |
+
+## 独立项目
+
+- [Llama 低秩微调](https://github.com/Qingxucoding/llama-lora-finetuning)
+- [电影推荐系统](https://github.com/Qingxucoding/movie-recommender-benchmark)
+- [引文图节点分类](https://github.com/Qingxucoding/citation-graph-node-classification)
+
+## 基础项目索引
 
 | 方向 | 源码 | 实验内容与输入 |
 | --- | --- | --- |
@@ -15,7 +34,7 @@
 | 神经网络 | [CNN](undergraduate/neural-networks/cnn/CNN.py) · [带池化的 CNN](undergraduate/neural-networks/cnn/CNN_pool.py) | 用 CIFAR-10 比较固定卷积结构与可配置卷积层数、通道数和池化的实现 |
 | 神经网络 | [自编码器](undergraduate/neural-networks/autoencoder/AE.py) | 用全连接编码器和解码器重建 MNIST 图像，以均方误差衡量重建损失 |
 | 强化学习 | [CartPole DQN](undergraduate/reinforcement-learning/cartpole-dqn/main.py) | 实现经验回放、目标网络、ε-greedy 探索与回合奖励记录 |
-| 搜索 | [中国象棋博弈搜索](undergraduate/search-and-optimization/xiangqi-minimax/MyAI.py) | 基于课程提供的局面评分框架，实现 Minimax、Alpha-Beta 剪枝和走棋回溯 |
+| 搜索 | [中国象棋博弈搜索](undergraduate/search-and-optimization/xiangqi-minimax/MyAI.py) | 基于原有局面评分框架，实现 Minimax、Alpha-Beta 剪枝和走棋回溯 |
 | 组合优化 | [遗传算法路径搜索](undergraduate/search-and-optimization/genetic-tsp/main.py) | 使用轮盘赌选择、排列交叉、逆序变异和精英保留，输出历史路径动图 |
 
 ## 实验展示
@@ -50,7 +69,7 @@
 
 - 按脚本导入安装依赖。图像与聚类实验使用 PyTorch、NumPy、pandas、SciPy、scikit-learn 或 Matplotlib，遗传算法动图导出使用 Matplotlib 和 Pillow。
 - CartPole 脚本使用返回 `(observation, info)` 的 `reset()` 和返回五项的 `step()` 接口。归档默认环境名为 `CartPole-v0`，请按所用 Gym 版本选择兼容环境。
-- 象棋目录保存搜索与评分模块。该模块依赖原课程的棋盘框架，可独立阅读搜索逻辑。完整对弈界面需要课程配套材料。
+- 象棋目录保存搜索与评分模块。该模块依赖原有棋盘框架，可独立阅读搜索逻辑。完整对弈界面需要配套材料。
 - 遗传算法脚本读取同目录的 `city.txt`，每行依次为从 1 开始的节点编号、横坐标、纵坐标，以空白分隔。
 
-公开版包含源码和历史展示用图。训练数据、检查点、课程配套文件及 IDE 配置保存在本地。
+公开版包含源码和历史展示用图。训练数据、检查点、配套框架文件及 IDE 配置保存在本地。
