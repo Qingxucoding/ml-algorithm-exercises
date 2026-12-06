@@ -1,0 +1,7 @@
+.venv/
+.mplconfig/
+__pycache__/
+tmp/
+outputs/
+Employment_Unemployment_GDP_data.csv
+data/ne_10m_admin_0_countries.zip
