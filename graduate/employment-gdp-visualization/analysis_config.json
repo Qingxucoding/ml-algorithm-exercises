@@ -1,0 +1,53 @@
+{
+  "source_csv": "Employment_Unemployment_GDP_data.csv",
+  "source_url": "https://www.kaggle.com/datasets/akshatsharma2/global-jobs-gdp-and-unemployment-data-19912022",
+  "employment_year": 2020,
+  "countries": [
+    {"name": "China", "label_zh": "中国", "iso3": "CHN"},
+    {"name": "United States", "label_zh": "美国", "iso3": "USA"},
+    {"name": "Germany", "label_zh": "德国", "iso3": "DEU"},
+    {"name": "India", "label_zh": "印度", "iso3": "IND"},
+    {"name": "Brazil", "label_zh": "巴西", "iso3": "BRA"}
+  ],
+  "sectors": [
+    {"name": "Agriculture", "label_zh": "农业", "source_column": "Employment Sector: Agriculture"},
+    {"name": "Industry", "label_zh": "工业", "source_column": "Employment Sector: Industry"},
+    {"name": "Services", "label_zh": "服务业", "source_column": "Employment Sector: Services"}
+  ],
+  "employment_unit": "percent of total employment, stored on a 0-100 scale",
+  "sector_sum_tolerance_percentage_points": 0.01,
+  "gdp_map_year": 1991,
+  "gdp_column": "GDP (in USD)",
+  "recommended_toolchain": ["pandas", "Matplotlib", "GeoPandas"],
+  "employment_chart": {
+    "palette_name": "Okabe-Ito three-color categorical subset",
+    "palette_source_url": "https://jfly.uni-koeln.de/color/",
+    "sector_colors": {
+      "Agriculture": "#009E73",
+      "Industry": "#E69F00",
+      "Services": "#0072B2"
+    },
+    "axis_min_pct": 0,
+    "axis_max_pct": 100,
+    "label_decimal_places": 1,
+    "png_dpi": 300
+  },
+  "gdp_map": {
+    "boundary_archive": "data/ne_10m_admin_0_countries.zip",
+    "boundary_metadata": "data/boundary_source.json",
+    "country_aliases": "data/country_aliases.json",
+    "colormap": "cividis",
+    "normalization": "logarithmic",
+    "vmin_usd": 100000000,
+    "vmax_usd": 10000000000000,
+    "missing_color": "#DADDE2",
+    "projection": "+proj=robin +lon_0=0 +datum=WGS84 +units=m +no_defs",
+    "png_dpi": 300
+  },
+  "notes": [
+    "Employment percentage interpretation is supported by value ranges and sums near 100; indicator metadata is absent from the CSV.",
+    "Interpret GDP as total USD, not GDP per capita. Current versus constant prices and the original indicator code are unconfirmed.",
+    "These five ISO3 codes are explicit labels, not a completed world-boundary join.",
+    "Keep original values; do not impute absent country-year records or renormalize sector shares."
+  ]
+}

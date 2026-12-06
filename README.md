@@ -1,6 +1,6 @@
 # 机器学习与人工智能算法练习
 
-收录 Python、NumPy、scikit-learn 和 PyTorch 的算法实现与实验。基础部分覆盖分类、聚类、神经网络和搜索；进阶部分加入模型比较、迁移学习与数据质量。
+收录 Python、NumPy、scikit-learn 和 PyTorch 的算法实现与实验。基础部分覆盖分类、聚类、神经网络和搜索；进阶部分涵盖模型比较、迁移学习、数据质量与可视化。
 
 ## 进阶项目索引
 
@@ -16,6 +16,8 @@
 | 数据质量与选择 | [多标注者标签融合](graduate/multi-annotator-label-curation/README.md) | 折外概率与 CROWDLAB 共识标签 |
 | 数据质量与选择 | [标签错误检测](graduate/label-error-detection/README.md) | XGBoost 折外概率与 confident joint |
 | 数据质量与选择 | [主动学习与熵筛选](graduate/active-learning-and-entropy-selection/README.md) | 主动采样、近邻扩展与微调数据筛选 |
+| 数据探索与可视化 | [全球健康与财富气泡图评析](graduate/global-health-bubble-chart-review/README.md) | 视觉编码分析、可读性评估与改进建议 |
+| 数据探索与可视化 | [就业结构与全球 GDP 可视化](graduate/employment-gdp-visualization/README.md) | 年度数据审计、地理边界连接和对数分级设色 |
 
 ## 独立项目
 
@@ -24,6 +26,7 @@
 - [引文图节点分类](https://github.com/Qingxucoding/citation-graph-node-classification)
 - [关系型信贷风险建模](https://github.com/Qingxucoding/relational-credit-risk)
 - [球员轨迹预测](https://github.com/Qingxucoding/nfl-trajectory-prediction)
+- [COVID-19 联动散点图](https://github.com/Qingxucoding/covid-linked-scatterplots)
 
 ## 基础项目索引
 

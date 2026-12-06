@@ -1,0 +1,6 @@
+# Direct plotting dependencies verified in .venv (Python 3.12.14).
+# requirements-lock.txt also pins all transitive dependencies.
+-r requirements-analysis.txt
+matplotlib==3.11.2
+geopandas==1.2.0
+pycountry==26.2.16
