@@ -8,8 +8,10 @@
 | --- | --- | --- |
 | 表格分类 | [表格生存预测基线](graduate/tabular-survival-baseline/README.md) | 分层交叉验证比较决策树与随机森林 |
 | 表格分类 | [树模型与集成学习对比](graduate/tree-ensemble-classification/README.md) | 分组中位数填补与重复分层交叉验证 |
+| 表格分类 | [贷款违约分类](graduate/loan-default-classification/README.md) | 分层验证、分类阈值与缺失模式分析 |
 | 视觉与文本 | [图像迁移学习与神经网络基础](graduate/image-transfer-learning/README.md) | VGG16 冻结特征、端到端微调与 NumPy 梯度检查 |
 | 视觉与文本 | [影评情感分类](graduate/movie-review-sentiment/README.md) | TF-IDF、逻辑回归和单例解释 |
+| 视觉与文本 | [金融短文本主题分类](graduate/financial-topic-classification/README.md) | TF-IDF 与 BERT-Tiny 比较及分类错误分析 |
 | 强化学习 | [游戏视觉强化学习实现对比](graduate/visual-rl-implementation-review/README.md) | 两套 DDPG 实现的流程比较与数值复核 |
 | 数据质量与选择 | [多标注者标签融合](graduate/multi-annotator-label-curation/README.md) | 折外概率与 CROWDLAB 共识标签 |
 | 数据质量与选择 | [标签错误检测](graduate/label-error-detection/README.md) | XGBoost 折外概率与 confident joint |
@@ -20,6 +22,8 @@
 - [Llama 低秩微调](https://github.com/Qingxucoding/llama-lora-finetuning)
 - [电影推荐系统](https://github.com/Qingxucoding/movie-recommender-benchmark)
 - [引文图节点分类](https://github.com/Qingxucoding/citation-graph-node-classification)
+- [关系型信贷风险建模](https://github.com/Qingxucoding/relational-credit-risk)
+- [球员轨迹预测](https://github.com/Qingxucoding/nfl-trajectory-prediction)
 
 ## 基础项目索引
 
